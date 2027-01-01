@@ -60,6 +60,7 @@ def test_broken_yaml_is_an_error_on_the_row_not_an_exception(tmp_path):
 
 def test_the_nbdev_job_only_runs_commands_and_flags_the_installed_nbdev_has():
     "nbdev 3 ships hyphenated scripts only, and `nbdev-clean` has no `--check_all`."
+    import pytest; pytest.importorskip('nbdev')
     import shlex, shutil, subprocess, sys
     from pathlib import Path
     from gheasy.workflow import Workflow

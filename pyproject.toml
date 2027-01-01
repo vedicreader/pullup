@@ -48,4 +48,4 @@ open-graph = true
 twitter-card = true
 toc = true
 [dependency-groups]
-dev = ['pytest>=8.0.0', 'pytest-asyncio>=1.0.0', 'nbdev>=3.3.11']
+dev = ['pytest>=8.0.0', 'pytest-asyncio>=1.0.0', 'fastship>=0.1.56']

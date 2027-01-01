@@ -20,9 +20,9 @@ dependencies = ['fastcore>=1.8.17', 'ptymini>=0.0.5', 'pyyaml>=6.0', 'dockeasy>=
 Repository = "https://github.com/vedicreader/pullup"
 Documentation = "https://vedicreader.github.io/pullup"
 
-[project.entry-points.nbdev]
-pullup = "pullup._modidx:d"
 
+[project.entry-points.fastship]
+pullup = "pullup._modidx:d"
 [tool.hatch.version]
 path = "pullup/__init__.py"
 
@@ -32,13 +32,20 @@ packages = ["pullup"]
 [tool.hatch.build.targets.sdist]
 include = ["/pullup", "/README.md", "/pyproject.toml"]
 
-[tool.nbdev]
-doc_host = "https://vedicreader.github.io"
-doc_baseurl = "/pullup"
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "auto"
 
+[tool.fastship]
+ship-path = "nbs"
+doc-host = "https://vedicreader.github.io"
+doc-baseurl = "/pullup"
+math = "dollars"
+title = "pullup"
+site-url = "https://vedicreader.github.io/pullup"
+description = "build, release, and deploy projects"
+open-graph = true
+twitter-card = true
+toc = true
 [dependency-groups]
-dev = ['pytest>=8.0.0', 'pytest-asyncio>=1.0.0', 'nbdev>=3.3.11']
+dev = ['pytest>=8.0.0', 'pytest-asyncio>=1.0.0', 'fastship>=0.1.56']
